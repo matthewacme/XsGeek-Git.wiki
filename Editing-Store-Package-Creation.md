@@ -13,8 +13,6 @@ Because the previous system for creating store packages used the MSIXBUNDLE form
    1. In the format of `C:\src\xsgeek\git\XSGeek-WinUI\Presentation\Deployables\AppPackages\<appId>\XSGeek.Windows[.<appId>]_<ver>_<arch>_Test\XSGeek.Windows[.<appId>]_<ver>_<arch>.msix`
 3. Create a new folder under the AppPackages\Ad directory and name it the same as `v<ver>` from name of the MSIX files.
    1. i.e, if the file are named `XSGeek.Windows.AdFree_10.0.6.0_ARM64.msix`, the new folder would be named `v10.0.6`
-4. ~~Copy the three MSIX files from the various Architecture folders into the new folder.~~
-5. ~~Run the following is the commands to create the MSIXBUNDLE:~~
 
 ### Modify the manifest files
 
